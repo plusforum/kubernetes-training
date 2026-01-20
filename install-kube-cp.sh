@@ -1,3 +1,5 @@
+#!/bin/bash
+
 ### script to install containerd and kubernetes services
 ## YELLOW='\033[0;33m'
 
@@ -101,4 +103,5 @@ echo -e "\n"
 echo -e "${YELLOW} To add the worker Node to the Cluster, execute the 'shell.sh' file on worker node in sudo mode."
 echo -e "\n"
 echo -e "\n"
+
 
