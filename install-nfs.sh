@@ -1,3 +1,5 @@
+#!/bin/bash
+
 ### install nfs-kernel server
 sudo apt-get update
 
@@ -12,4 +14,5 @@ sudo chmod 777 /mnt/nfs_share/
 
 sudo echo -e "/mnt/nfs_share *(rw,sync,no_root_squash,no_subtree_check)" | sudo tee /etc/exports
 sudo exportfs -a
+
 sudo systemctl restart nfs-kernel-server
