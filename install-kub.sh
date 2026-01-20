@@ -1,3 +1,5 @@
+#!/bin/bash
+
 ### script to install containerd and kubernetes services
 
 sudo apt-get update
