@@ -1,3 +1,5 @@
+#!/bin/bash
+
 ### script to install containerd and kubernetes services
 
 sudo apt-get update
@@ -64,3 +66,4 @@ echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.
 sudo apt update
 sudo apt install -y kubelet kubeadm kubectl
 sudo apt-mark hold kubelet kubeadm kubectl
+
